@@ -1,8 +1,39 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
-	"importusers-email": "ای میل"
+	"importusers": "ورتݨ آلے اندر گھن آؤ",
+	"importusers-desc": "UTF-8 انکوڈڈ CSV فائل توں [[Special:ImportUsers|ورتݨ آلے اندر گھن آوݨ]] دی وڈی مقدار وچ اجازت ݙیندے",
+	"importusers-uploadfile": "فائل اپ لوڈ کرو",
+	"importusers-form-caption": "ان پٹ فائل:",
+	"importusers-file": "ان پٹ فائل دی بݨتر تے فارمیٹ:",
+	"importusers-file-structure": "بݨاوٹ:",
+	"importusers-file-format": "فارمیٹ:",
+	"importusers-form-replace-present": "موجود ورتݨ آلے بدلو",
+	"importusers-form-add-to-group": "ورتݨ آلے موجود گروہاں وچ شامل کرو",
+	"importusers-form-button": "اندر گھن آؤ",
+	"importusers-user-added": "{{GENDER:$1|ورتݨ آلا}} \"$1\" شامل تھی ڳیا۔",
+	"importusers-user-present-update": "{{GENDER:$1|ورتݨ آلا}} \"$1\" پہلاں موجود ہے اتے اپ ڈیٹ تھی ڳیا ہے۔",
+	"importusers-user-present-no-update": "{{GENDER:$1|ورتݨ آلا}} \"$1\" پہلاں موجود ہے اتے اپ ڈیٹ کائنی تھیا۔",
+	"importusers-user-invalid-format": "سطر #$1 وچ ورتݨ آلے دا ڈیٹا درست شکل وچ کائنی یا خالی ہے اتے چھوڑ ݙتا ڳیا۔",
+	"importusers-log": "ورتݨ آلے اندر گھن آوݨ دا لاگ",
+	"importusers-log-list": "اندر گھن آندے یا تازہ کیتے ڳئے ورتݨ آلے:",
+	"importusers-log-summary": "اندر گھن آوݨ دا خلاصہ:",
+	"importusers-log-summary-all": "کل {{PLURAL:$1|ورتݨ آلا|ورتݨ آلے}}: $1",
+	"importusers-log-summary-added": "{{PLURAL:$1|{{GENDER:$2|ورتݨ آلا}}|ورتݨ آلے}} شامل کیتے ڳئے: $1",
+	"importusers-log-summary-updated": "{{PLURAL:$1|ورتݨ آلا|ورتݨ آلے}} تازہ کیتے ڳئے: $1",
+	"importusers-login-name": "لاگ ان ناں",
+	"importusers-password": "پاس ورڈ",
+	"importusers-email": "ای میل",
+	"importusers-realname": "اصلی ناں",
+	"importusers-group": "ورتکار گروہ",
+	"importusers-bad-password": "نقص \"$2\" دے سبب ورتݨ آلے \"$1\" کیتے پاس ورڈ مقرر کائنی تھی سڳا۔ ورتݨ آلا پاس ورڈ نال لاگ ان کائنی کر سڳسے جݙاں تائیں او ای میل دے ذریعے اپݨا پاس ورڈ ولدا مقرر کائنی کریندا۔",
+	"importusers-file-format-desc": "CSV فائل UTF-8 انکوڈ ہووے، فیلڈ کامیاں نال وکھریاں ہوون تے متن فیلڈ ڈبل کوٹس وچ بند کائنی ہووݨے چاہیدے۔",
+	"importusers-invalid-file": "فائل درست CSV فائل کائنی لڳدی۔ مہربانی کرکے یقینی بݨاؤ جو اے درست فارمیٹ وچ ہے۔",
+	"importusers-user-invalid": "ورتݨ آلا ناں \"$1\" درست ورتݨ آلا ناں کائنی تے بݨایا کائنی ونڄ سڳا۔",
+	"right-import_users": "ورتن آلے وݙی ڳنتری وچ درآمد کرو",
+	"action-import_users": "ورتن آلے ایں وکی وچ درآمد کرو"
 }
