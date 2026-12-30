@@ -8,7 +8,7 @@
 		]
 	},
 	"importusers": "Benotzer importéieren",
-	"importusers-desc": "Erlaabt et [[Special:ImportUsers|Benotzer zesummen z'importéieren]] aus engem CSV(Comma-Separated Values)-Fichier; Codéierung: UTF-8",
+	"importusers-desc": "Erlaabt et a grousser Zuel [[Special:ImportUsers|Benotzer z'importéieren]] aus engem CSV-Fichier mat der Codéierung UTF-8",
 	"importusers-uploadfile": "Fichier eroplueden",
 	"importusers-form-caption": "Inputfichier:",
 	"importusers-file": "Struktur a Format vum Inputfichier:",
@@ -32,7 +32,10 @@
 	"importusers-email": "E-Mail-Adress",
 	"importusers-realname": "richtegen Numm",
 	"importusers-group": "Benotzergrupp",
+	"importusers-bad-password": "D'Passwuert fir de Benotzer „$1“ konnt wéinst dem Feeler „$2“ net festgeluecht ginn. De Benotzer wäert sech net mat engem Passwuert alogge kënnen, bis e säi Passwuert per E-Mail zeréckgesat huet.",
 	"importusers-file-format-desc": "Den CSV-Fichier muss UTF-8-codéiert sinn, déi eenzel Felder mussen duerch e Komma getrennt sinn an d'Textfelder däerfen net tëscht duebele Gänseféisercher stoen.",
+	"importusers-invalid-file": "De Fichier schéngt kee gültegen CSV-Fichier ze sinn. Kuckt wgl., datt e richteg formatéiert ass.",
+	"importusers-user-invalid": "De Benotzernumm „$1“ ass kee gültege Benotzernumm a konnt net ugeluecht ginn.",
 	"right-import_users": "Benotzer a grousser Zuel importéieren",
 	"action-import_users": "Benotzer a grousser Zuel z'importéieren"
 }
